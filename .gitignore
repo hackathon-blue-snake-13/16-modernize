@@ -57,3 +57,10 @@ htmlcov/
 coverage.xml
 *.cover
 .hypothesis/
+
+# GPG keys and credentials #
+############################
+*.gpg
+*.key
+*.pem
+*.pfx
